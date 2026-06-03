@@ -1,0 +1,6 @@
+{
+  "name": "Teacher Attendance System",
+  "description": "A digital attendance registry for teachers with identification, camera scan simulation, live signature capture, and an administrative management panel.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
